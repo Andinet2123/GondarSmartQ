@@ -1,0 +1,81 @@
+{
+  "model_version": "1.0.0",
+  "selected_model_name": "gradient_boosting",
+  "selected_estimator_class": "GradientBoostingRegressor",
+  "outperforms_baseline": true,
+  "data_source": "synthetic_development_model",
+  "trained_at_utc": "2026-11-28T08:34:42.665433+00:00",
+  "feature_names": [
+    "queue_ahead",
+    "active_providers",
+    "average_consultation_minutes",
+    "hour_of_day",
+    "day_of_week",
+    "new_arrivals_last_30min",
+    "service_type"
+  ],
+  "numeric_features": [
+    "queue_ahead",
+    "active_providers",
+    "average_consultation_minutes",
+    "hour_of_day",
+    "day_of_week",
+    "new_arrivals_last_30min"
+  ],
+  "categorical_features": [
+    "service_type"
+  ],
+  "target_column": "actual_wait_minutes",
+  "service_types": [
+    "GENERAL",
+    "PEDIATRIC",
+    "MATERNITY",
+    "EMERGENCY"
+  ],
+  "training_configuration": {
+    "random_seed": 42,
+    "test_size": 0.2,
+    "train_rows": 2000,
+    "test_rows": 500,
+    "regressor_params": {
+      "alpha": 0.9,
+      "ccp_alpha": 0.0,
+      "criterion": "deprecated",
+      "init": null,
+      "learning_rate": 0.06,
+      "loss": "squared_error",
+      "max_depth": 4,
+      "max_features": null,
+      "max_leaf_nodes": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 15,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "n_estimators": 200,
+      "n_iter_no_change": null,
+      "random_state": 42,
+      "subsample": 1.0,
+      "tol": 0.0001,
+      "validation_fraction": 0.1,
+      "verbose": 0,
+      "warm_start": false
+    }
+  },
+  "evaluation_metrics": {
+    "gradient_boosting": {
+      "mae": 10.7167,
+      "rmse": 14.8993,
+      "r2": 0.9465
+    },
+    "hist_gradient_boosting": {
+      "mae": 10.8623,
+      "rmse": 15.213,
+      "r2": 0.9442
+    },
+    "dummy_mean_baseline": {
+      "mae": 50.2493,
+      "rmse": 64.6596,
+      "r2": -0.0082
+    }
+  }
+}

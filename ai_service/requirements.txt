@@ -1,0 +1,20 @@
+# Core ML and data processing
+numpy==2.5.5
+pandas==3.1.1
+scikit-learn==1.9.1
+scipy==1.18.1
+joblib==1.6.0
+
+# Visualization and EDA
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# API server and validation
+fastapi==0.165.0
+uvicorn==0.54.0
+pydantic==2.14.4
+python-dotenv==1.2.4
+
+# Testing
+pytest==9.2.0
+httpx==0.29.0

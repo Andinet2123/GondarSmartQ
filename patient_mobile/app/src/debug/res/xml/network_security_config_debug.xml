@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Debug builds only: permit HTTP cleartext for emulator (10.0.2.2), adb reverse (127.0.0.1), and LAN dev testing. Release builds use network_security_config.xml with strict HTTPS. -->
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
